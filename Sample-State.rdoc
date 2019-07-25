@@ -1,0 +1,114 @@
+ entities: {
+    
+    users: {
+        1: {
+            id: 1
+            firstName: "Galo",
+            lastName: "Desalazar",
+            emailAddress: 'Galito@gmail.com',
+        }
+
+        2: {
+            id: 2,
+            firstName: 'Marina',
+            lastName: 'Andrycich -Ojeda',
+            emailAddress: "mao@gamail.com"
+        }
+        3: {
+            id: 3,
+            firstName: 'Kuna',
+            lastName: 'Matata',
+            emailAddress: "kuna@gamail.com"
+        }
+           
+    }
+
+    surfSpots: {
+        1: {
+            id: 1,
+            hostId: 1,
+            title: "Surfrider Beach",
+            desctiption: "Tubes for days",
+            price: 50,
+            location: "Malibu, California",
+            photoId: [7,8,9],
+        }
+
+        2: {
+            id: 2,
+            hostId: 1,
+            title: "Montanita Beach",
+            desctiption: "Hippy sand breaks",
+            price: 30,
+            location: "Montanita, Ecuador",
+            photoId: [1,2,3],
+        }
+
+        3: {
+            id: 3,
+            hostId: 2,
+            title: "Puerto Escondido",
+            desctiption: "Burrito barrel",
+            price: 50,
+            location: "Southern Oaxaca, Mexico",
+            photoId: [4,5,6],
+        }
+    }
+
+    bookings: {
+        1:{
+            id: 1,
+            surfSpotId: 3,
+            userId: 1,
+            checkIn: 9/9/2019,
+            checkOut: 9/12/2019,
+            numberOfGuest: 4,
+        }
+        2:{
+            id: 2,
+            surfSpotId: 2,
+            userId: 2,
+            checkIn: 9/1/2019,
+            checkOut: 9/10/2019,
+            numberOfGuest: 2,
+        }
+        3:{
+            id: 3,
+            surfSpotId: 1,
+            userId: 3,
+            checkIn: 8/13/2019,
+            checkOut: 8/17/2019,
+            numberOfGuest: 3,
+        }
+    }
+
+    reviews: {
+        1: {
+            id: 1,
+            surfSpotId: 2,
+            userId: 3,
+            body: " Besides the waves the ceviche was amazing"
+        }
+        2: {
+            id: 2,
+            surfSpotId: 1,
+            userId: 2,
+            body: "Campsite location was amazing!! Charlie Sheen lives next door and got to ride some waves with Gary Busey"
+        }
+        3: {
+            id: 3,
+            surfSpotId: 3,
+            userId: 1,
+            body: "Foods around location amazing, firepit scene is rocking"
+        }
+    }
+     
+    session: {
+        id: 2,
+    }
+
+    errors:{
+        login: ['Incorrect Usernmae and/or Password'],
+        review: ['please fill out comment section and press submit'],
+    }
+
