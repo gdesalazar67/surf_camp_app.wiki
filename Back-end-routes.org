@@ -1,6 +1,6 @@
-# HTML
+**  HTML
   * GET / StaticPagesController#root
-# API Endpoints
+**  API Endpoints
 USERS 
  * Post/api/users = sign up 
 SESSION
@@ -21,3 +21,9 @@ REVIEWS
  * GET/api/surfspots/:surfspotId/reviews = gets all reviews, nested
  * DELETE/api/reviews/:id
  * PATCH/api/reviews/:id
+PHOTOS
+ * GET/api/surfspots/:surfspotId/photos = gets all photos for surfspot, nested
+ * Post/api/surfspots/:surfspotId/photos = creates a new photo, nested
+ * DELETE/api/photos/:id = deletes photo  
+ 
+
