@@ -5,14 +5,15 @@
             id: 1
             firstName: "Galo",
             lastName: "Desalazar",
-            emailAddress: 'Galito@gmail.com',
+            emailAddress: 'Galito@gmail.com'
         }
 
         2: {
             id: 2,
             firstName: 'Marina',
             lastName: 'Andrycich -Ojeda',
-            emailAddress: "mao@gamail.com"
+            emailAddress: "mao@gamail.com",
+
         }
         3: {
             id: 3,
@@ -32,6 +33,14 @@
             price: 50,
             location: "Malibu, California",
             photoId: [7,8,9],
+            max_guest: 4,
+            campfire?: true,
+            pets?: true,
+            toilets?: false,
+            showers?: false,
+            wifi?: false,
+            water?: false,
+            tent?: false
         }
 
         2: {
@@ -42,6 +51,14 @@
             price: 30,
             location: "Montanita, Ecuador",
             photoId: [1,2,3],
+            max_guest: 4,
+            campfire?: true,
+            pets?: true,
+            toilets?: true,
+            showers?: true,
+            wifi?: true,
+            water?: true,
+            tent?: true
         }
 
         3: {
@@ -52,6 +69,14 @@
             price: 50,
             location: "Southern Oaxaca, Mexico",
             photoId: [4,5,6],
+            max_guest: 4,
+            campfire?: true,
+            pets?: false,
+            toilets?: true,
+            showers?: true,
+            wifi?: true,
+            water?: true,
+            tent?: false
         }
     }
 
@@ -82,6 +107,44 @@
         }
     }
 
+   activities: {
+    1:{
+        id: 1,
+        surfspotId: 1,
+        nightlife: true,
+        restaurants: true,
+        surfShop: true,
+        fishing: true,
+        hiking: false,
+        wildlifeWatching: true,
+        biking: false 
+    }
+
+    2:{
+        id: 2,
+        surfspotId: 2,
+        nightlife: false,
+        restaurants: false,
+        surfShop: false,
+        fishing: true,
+        hiking: false,
+        wildlifeWatching: true,
+        biking: true
+    }
+
+    3:{
+        id: 3,
+        surfspotId: 3,
+        nightlife: false,
+        restaurants: true,
+        surfShop: true,
+        fishing: false,
+        hiking: false,
+        wildlifeWatching: true,
+        biking: true
+     }
+   }
+ 
     reviews: {
         1: {
             id: 1,
@@ -111,4 +174,4 @@
         login: ['Incorrect Usernmae and/or Password'],
         review: ['please fill out comment section and press submit'],
     }
-
+}
