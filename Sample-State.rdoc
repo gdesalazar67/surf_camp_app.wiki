@@ -29,9 +29,10 @@
             id: 1,
             hostId: 1,
             title: "Surfrider Beach",
-            desctiption: "Tubes for days",
+            description: "Tubes for days",
             price: 50,
-            location: "Malibu, California",
+            lat: 350998860,
+            long: 3397041663,
             photoId: [7,8,9],
             max_guest: 4,
             campfire?: true,
@@ -47,9 +48,10 @@
             id: 2,
             hostId: 1,
             title: "Montanita Beach",
-            desctiption: "Hippy sand breaks",
+            description: "Hippy sand breaks",
             price: 30,
-            location: "Montanita, Ecuador",
+            lat: 350998860,
+            long: 3397041663,
             photoId: [1,2,3],
             max_guest: 4,
             campfire?: true,
@@ -65,9 +67,10 @@
             id: 3,
             hostId: 2,
             title: "Puerto Escondido",
-            desctiption: "Burrito barrel",
+            description: "Burrito barrel",
             price: 50,
-            location: "Southern Oaxaca, Mexico",
+            lat: 350998860,
+            long: 3397041663,
             photoId: [4,5,6],
             max_guest: 4,
             campfire?: true,
@@ -162,7 +165,7 @@
             id: 3,
             surfSpotId: 3,
             userId: 1,
-            body: "Foods around location amazing, firepit scene is rocking"
+            body: "Foods around location amazing, fire pit scene is rocking"
         }
     }
      
@@ -171,7 +174,7 @@
     }
 
     errors:{
-        login: ['Incorrect Usernmae and/or Password'],
+        login: ['Incorrect Username and/or Password'],
         review: ['please fill out comment section and press submit'],
     }
 }
