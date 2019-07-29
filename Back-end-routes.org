@@ -16,6 +16,7 @@ BOOKINGS
  * POST/api/surfspots/:surfspotId/bookings = creates new booking, nested 
  * DELETE/api/bookings/:id = deletes booking 
  * GET/api/bookings/:id = gets one booking 
+ * PATCH/api/bookings/:id = updates one booking
 REVIEWS
  * POST/api/surfspots/:surfspotId/reviews = create new review, nested
  * GET/api/surfspots/:surfspotId/reviews = gets all reviews, nested
@@ -25,5 +26,7 @@ PHOTOS
  * GET/api/surfspots/:surfspotId/photos = gets all photos for surfspot, nested
  * Post/api/surfspots/:surfspotId/photos = creates a new photo, nested
  * DELETE/api/photos/:id = deletes photo  
+SEARCH
+ * GET/maps.googleapis.com/maps/api/js?key=YOUR_API_KEY   = returns map with locations marked on map
  
 
