@@ -11,10 +11,10 @@ Welcome to the surf_camp_app Schema.
 | zip_code        | integer   | not null         |
 | timestamps      | date      | not null         |
 
-add_index :users, session_token 
-user has_many surfspots
-user has_many reviews 
-user has_many bookings 
+add_index :users, session_token\ 
+user has_many surfspots\
+user has_many reviews \
+user has_many bookings \
 host has_many bookings
 
 
@@ -37,11 +37,11 @@ host has_many bookings
 | tent?       | boolean                  | not null              |
 | timestamps  | date                     | not null              |
 
-add_index :surfspots, :host_id, :lat, :long, :price, :title
-surfspot belongs_to user
-surfspot has_many photos
-surfspot has_many reviews
-surfspot has_many bookings
+add_index :surfspots, :host_id, :lat, :long, :price, :title\
+surfspot belongs_to user\
+surfspot has_many photos\
+surfspot has_many reviews\
+surfspot has_many bookings\
 surfspot has_many activities
 
 | Photos      | data_type | details               |
@@ -51,8 +51,8 @@ surfspot has_many activities
 | img url     | string    | not null              |
 | timestamp   | date      | not null              |
 
-add_index :photos, :surfspot_id
-foreign_key: photos belong_to surfspot, 
+add_index :photos, :surfspot_id\
+photos belong_to surfspot
 
 
 | Reviews     | data_type | details               |
@@ -63,8 +63,8 @@ foreign_key: photos belong_to surfspot,
 | body        | text      | not null              |
 | timestamp   | date      | not null              |
 
-add_index :reviews, surfspot_id, :author_id
-reviews belong_to surfspot
+add_index :reviews, surfspot_id, :author_id\
+reviews belong_to surfspot\
 reviews belong_to user
 
 | Bookings        | data_type | details               |
@@ -78,9 +78,9 @@ reviews belong_to user
 | number_of_guest | integer   | not null              |
 | timestamp       | date      | not null              |
 
-add_index :bookings, :surfspot_id, :user_id, :host_id
-booking belongs_to surfspot
-booking belongs_to user
+add_index :bookings, :surfspot_id, :user_id, :host_id\
+booking belongs_to surfspot\
+booking belongs_to user\
 booking belongs_to host
 
 | activities        | data-type | details               |
@@ -95,5 +95,5 @@ booking belongs_to host
 | wildlife watching | boolean   | not null              |
 | biking            | boolean   | not null              |
 
-add_index: :activities, :surfspot_id
+add_index: :activities, :surfspot_id\
 activity belongs_to surfspot 
